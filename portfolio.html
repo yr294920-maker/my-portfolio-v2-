@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="#" class="logo">Portfolio.</a>
+        <ul>
+            <li class="active"><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Portfolio</a></li>
+            <li><a href="#">Service</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+
+    </nav>
+    <div class="bars-animation">
+        <div class="bar" style="--i:6;"></div>
+        <div class="bar" style="--i:5;"></div>
+        <div class="bar" style="--i:4;"></div>
+        <div class="bar" style="--i:3;"></div>
+        <div class="bar" style="--i:2;"></div>
+        <div class="bar" style="--i:1;"></div>
+    </div>
+    <section class="home"> 
+        <div class="home-info">
+            <h1>Yadav Rohit</h1>
+            <h2>I'm a
+                <span style="--i:3;" data-text="Frontend Developer">Frontend Developer</span>
+                <span style="--i:2;" data-text="Designer">Designer</span>
+                <span style="--i:1;" data-text="Learner">Learner</span>
+            </h2>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Sapiente dolor tempora doloribus magnam blanditiis accusantium nemo pariatur rem commodi id perspiciatis voluptates sed nam atque porro, dolores obcaecati soluta quo.</p>
+            <div class="btn-sci">
+                <a href="#" class="btn">Download CV</a>
+                <div class="sci">
+                    <a href="#"><i class="bx bxl-github"></i></a>
+                    <a href="#"><i class="bx bxl-linkedin"></i></a>
+                    <a href="#"><i class="bx bxl-twitter"></i></a>
+                    <a href="#"><i class="bx bxl-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="home-img">
+            <div class="img-box">
+                <div class="img-item">
+                    <img src="goku2.png"alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Add this section after Home section -->
+<section class="skills" id="skills">
+    <div class="container">
+        <h2 class="section-title">My <span>Tech Stack</span></h2>
+        <div class="skills-grid">
+            <!-- Skill Card Example -->
+            <div class="skill-card">
+                <div class="skill-icon"><i class="bx bxl-html5"></i></div>
+                <h3>HTML5</h3>
+                <div class="skill-progress">
+                    <div class="progress-bar" style="width: 85%;">85%</div>
+                </div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon"><i class="bx bxl-css3"></i></div>
+                <h3>CSS3</h3>
+                <div class="skill-progress">
+                    <div class="progress-bar" style="width: 80%;">80%</div>
+                </div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon"><i class="bx bxl-javascript"></i></div>
+                <h3>JavaScript</h3>
+                <div class="skill-progress">
+                    <div class="progress-bar" style="width: 65%;">65%</div>
+                </div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon"><i class="bx bxl-python"></i></div>
+                <h3>Python</h3>
+                <div class="skill-progress">
+                    <div class="progress-bar" style="width: 70%;">70%</div>
+                </div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon"><i class="bx bxl-mysql"></i></div>
+                <h3>MySQL</h3>
+                <div class="skill-progress">
+                    <div class="progress-bar" style="width: 60%;">60%</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="projects" id="projects">
+    <div class="container">
+        <h2 class="section-title">My <span>Projects</span></h2>
+        <div class="projects-grid">
+            <!-- Project Card Example -->
+            <div class="project-card">
+                <div class="project-img">
+                    <img src="j.png" alt="Library Management System">
+                </div>
+                <div class="project-info">
+                    <h3>Library Management System</h3>
+                    <p>Python + MySQL based desktop app to manage library books, issue/return records.</p>
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>MySQL</span>
+                        <span>Tkinter</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" target="_blank"><i class="bx bxl-github"></i> GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Add more project cards for your assignments -->
+        </div>
+    </div>
+</section>
+<!-- Add this in navbar, after hamburger -->
+<div class="theme-toggle">
+    <i class="bx bx-moon"></i>
+</div>
+<script src="script.js"></script>
+
+</body>
+</html>
